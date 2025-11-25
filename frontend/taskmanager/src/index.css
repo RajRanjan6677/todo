@@ -1,0 +1,273 @@
+:root {
+  font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #0f172a;
+  background-color: #f5f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f2fe, #f5f3ff);
+}
+
+.app-shell {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.app-main {
+  display: flex;
+  justify-content: center;
+}
+
+.panel {
+  width: 100%;
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.75rem;
+  box-shadow: 0 25px 40px rgba(15, 23, 42, 0.08);
+}
+
+.panel-header h2 {
+  margin: 0 0 0.25rem;
+}
+
+.panel-header p {
+  margin: 0;
+  color: #64748b;
+}
+
+.auth-form,
+.todo-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.95rem;
+  color: #334155;
+}
+
+.form-field input,
+.form-field textarea {
+  border: 1px solid #cbd5f5;
+  border-radius: 0.6rem;
+  padding: 0.65rem 0.85rem;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  border-color: #3b82f6;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.primary-button,
+.secondary-button,
+.auth-form button,
+.todo-actions button {
+  border: none;
+  border-radius: 0.6rem;
+  padding: 0.65rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.primary-button {
+  background: #2563eb;
+  color: #fff;
+}
+
+.primary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.secondary-button {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.9rem;
+  background: #f8fafc;
+}
+
+.todo-main {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.todo-main input[type='checkbox'] {
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-top: 0.3rem;
+}
+
+.todo-title {
+  font-weight: 600;
+  margin: 0;
+}
+
+.todo-description {
+  margin: 0.35rem 0 0;
+  color: #475569;
+}
+
+.todo-meta {
+  margin: 0.35rem 0 0;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.todo-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.todo-actions button {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.todo-actions .danger {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.todo-completed .todo-title {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.todo-empty {
+  text-align: center;
+  color: #94a3b8;
+}
+
+.form-error {
+  color: #b91c1c;
+  margin: 0;
+}
+
+.form-switch {
+  margin-top: 1.5rem;
+  text-align: center;
+  color: #475569;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0;
+}
+
+.banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 0.75rem;
+  padding: 0.9rem 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.banner button {
+  border: none;
+  background: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.banner-success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.banner-error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.user-chip {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  background: #e0e7ff;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+}
+
+.user-chip button {
+  border: none;
+  background: #1d4ed8;
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.25rem 0.8rem;
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 1rem;
+  }
+
+  .app-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .todo-item {
+    flex-direction: column;
+  }
+
+  .todo-actions {
+    flex-direction: row;
+  }
+}
